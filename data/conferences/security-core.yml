@@ -97,7 +97,7 @@ conferences:
           camera_ready: "2027-07-05"
         conference_date: "2027-10-11 ~ 2027-10-15"
         place: "Atlanta, USA"
-        note: "CCS 2027 페이지는 열렸으나 일정이 아직 없다 — \"Coming in October 2027\"과 개최지만 게시돼 있다."
+        note: "1차 사이클. CFP 초안(Draft) — 2026-12-14까지 의견 수렴 후 확정본이 나온다. 날짜가 바뀔 수 있다. Early-reject 통보 2027-03-03, artifact 업로드 2027-01-18."
         source_url: https://github.com/ACM-CCS-2027/CfP/blob/main/CfP.md
         last_verified_at: "2026-12-02"
         confidence: auto
