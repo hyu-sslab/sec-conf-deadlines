@@ -30,7 +30,7 @@ conferences:
         place: "Baltimore, MD, USA"
         note: "Preliminary Call for Papers 단계다. 마감 시각이 AoE가 아니라 US EST 17:59(UTC 22:59)다."
         source_url: https://www.usenix.org/conference/osdi27/call-for-papers
-        last_verified_at: "2026-11-06"
+        last_verified_at: "2026-12-02"
         confidence: auto
 
   - id: sosp
@@ -122,8 +122,8 @@ conferences:
         conference_date: "2028-05-09 ~ 2028-05-11"
         place: "Santa Clara, CA, USA"
         note: "CFP 미공개. 개최 일정·장소는 USENIX NSDI 목록 페이지 기준."
-        source_url: https://www.usenix.org/conferences/byname/178
-        last_verified_at: "2026-11-19"
+        source_url: https://www.usenix.org/conference/nsdi28
+        last_verified_at: "2026-12-02"
         confidence: auto
 
   - id: eurosys
